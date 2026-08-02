@@ -14,42 +14,42 @@
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 7.941667000000001,
         "dur": 7.627,
-        "zoom": "in"
+        "motion": "zoom_out"
       }
     ]
   },
@@ -68,49 +68,49 @@
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 7.941667000000001,
         "dur": 8.382,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   },
@@ -124,7 +124,7 @@
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 2.0,
         "dur": 3.443,
-        "zoom": "in"
+        "motion": "zoom_out"
       }
     ]
   },
@@ -143,35 +143,35 @@
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "pan_h"
       }
     ]
   },
@@ -185,42 +185,42 @@
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 6.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 2.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 6.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 6.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 2.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 6.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   },
@@ -239,42 +239,42 @@
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 7.941667000000001,
         "dur": 7.842,
-        "zoom": "out"
+        "motion": "pan_h"
       }
     ]
   },
@@ -288,42 +288,42 @@
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 6.0,
         "dur": 8.536,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 2.0,
         "dur": 8.536,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 6.0,
         "dur": 8.536,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/03_anzeichen1_fass_ohne_boden.mp4",
         "at": 6.0,
         "dur": 8.536,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 2.0,
         "dur": 8.536,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/05_anzeichen3_katastrophen_stress.mp4",
         "at": 6.0,
         "dur": 8.536,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   },
@@ -342,35 +342,35 @@
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 7.941667000000001,
         "dur": 7.258,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 7.941667000000001,
         "dur": 7.258,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 7.941667000000001,
         "dur": 7.258,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 7.941667000000001,
         "dur": 7.258,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 7.941667000000001,
         "dur": 7.258,
-        "zoom": "in"
+        "motion": "zoom_out"
       }
     ]
   },
@@ -389,35 +389,35 @@
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 7.941667000000001,
         "dur": 8.119,
-        "zoom": "out"
+        "motion": "pan_h"
       }
     ]
   },
@@ -431,42 +431,42 @@
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 2.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 4.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 2.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 4.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 2.0,
         "dur": 7.819,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 4.0,
         "dur": 7.819,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   },
@@ -480,21 +480,21 @@
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 1.0,
         "dur": 7.604,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 1.0,
         "dur": 7.604,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 1.0,
         "dur": 7.604,
-        "zoom": "in"
+        "motion": "pan_v"
       }
     ]
   },
@@ -508,28 +508,28 @@
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 6.0,
         "dur": 7.532,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 1.0,
         "dur": 7.532,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/02_kindheit_bezugsperson.mp4",
         "at": 6.0,
         "dur": 7.532,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/01_intro_nachtbett.mp4",
         "at": 1.0,
         "dur": 7.532,
-        "zoom": "in"
+        "motion": "pan_v"
       }
     ]
   },
@@ -543,35 +543,35 @@
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 4.0,
         "dur": 8.608,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 7.0,
         "dur": 8.608,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 4.0,
         "dur": 8.608,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 7.0,
         "dur": 8.608,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 4.0,
         "dur": 8.608,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   },
@@ -585,35 +585,35 @@
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 6.0,
         "dur": 7.489,
-        "zoom": "in"
+        "motion": "zoom_out"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 6.0,
         "dur": 7.489,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 6.0,
         "dur": 7.489,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/08_anzeichen5_selbstwert_split.mp4",
         "at": 6.0,
         "dur": 7.489,
-        "zoom": "out"
+        "motion": "zoom_in"
       },
       {
         "type": "still",
         "src": "assets/clips/09_anzeichen6_idealisierung.mp4",
         "at": 6.0,
         "dur": 7.489,
-        "zoom": "in"
+        "motion": "zoom_out"
       }
     ]
   },
@@ -632,21 +632,21 @@
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 7.941667000000001,
         "dur": 8.941,
-        "zoom": "out"
+        "motion": "pan_h"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 7.941667000000001,
         "dur": 8.941,
-        "zoom": "in"
+        "motion": "pan_v"
       },
       {
         "type": "still",
         "src": "assets/clips/10_outro_wachstum_cta.mp4",
         "at": 7.941667000000001,
         "dur": 8.941,
-        "zoom": "out"
+        "motion": "zoom_in"
       }
     ]
   }

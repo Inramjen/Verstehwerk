@@ -2,6 +2,7 @@ assets/clips/*.mp4
 build/frames/
 build/shots/
 build/spotcheck/
+build/test_src/
 build/video_silent.mp4
 build/concat_list.txt
 output/*.mp4

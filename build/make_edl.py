@@ -59,8 +59,10 @@ def split_into_shots(duration, n_hint=None):
     base = duration / n
     return [base] * n
 
+MOTIONS = ["zoom_in", "zoom_out", "pan_h", "pan_v"]
+
 edl = []
-zoom_toggle = 0
+motion_toggle = 0
 for i, para in enumerate(paragraphs):
     dur = raw_durations[i]
     clip = clip_map[i]
@@ -72,10 +74,11 @@ for i, para in enumerate(paragraphs):
             still_lens = split_into_shots(remainder)
             # freeze on the LAST frame of the clip itself for continuity
             for sl in still_lens:
-                zoom_toggle += 1
+                motion = MOTIONS[motion_toggle % len(MOTIONS)]
+                motion_toggle += 1
                 shots.append({
                     "type": "still", "src": f"{CLIPS_DIR}/{clip}", "at": CLIP_DUR - 0.1,
-                    "dur": round(sl, 3), "zoom": "in" if zoom_toggle % 2 == 0 else "out"
+                    "dur": round(sl, 3), "motion": motion
                 })
         elif remainder < -0.2:
             # paragraph shorter than the clip itself (rare) -> trim clip to paragraph length
@@ -83,13 +86,14 @@ for i, para in enumerate(paragraphs):
     else:
         sources = STILL_SOURCE[i]
         still_lens = split_into_shots(dur)
-        # cycle through sources (and vary zoom dir) so framing changes each shot
+        # cycle through sources (and vary motion) so framing changes each shot
         for j, sl in enumerate(still_lens):
             src, at = sources[j % len(sources)]
-            zoom_toggle += 1
+            motion = MOTIONS[motion_toggle % len(MOTIONS)]
+            motion_toggle += 1
             shots.append({
                 "type": "still", "src": f"{CLIPS_DIR}/{src}", "at": at,
-                "dur": round(sl, 3), "zoom": "in" if zoom_toggle % 2 == 0 else "out"
+                "dur": round(sl, 3), "motion": motion
             })
 
     edl.append({
