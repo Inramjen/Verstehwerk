@@ -5,3 +5,4 @@ build/spotcheck/
 build/video_silent.mp4
 build/concat_list.txt
 output/*.mp4
+!output/verstehwerk_video_compressed.mp4
